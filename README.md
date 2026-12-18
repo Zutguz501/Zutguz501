@@ -1,16 +1,13 @@
-## Hi there 👋
+# Howdy, I'm Zutguz501 🎨
 
-<!--
-**Zutguz501/Zutguz501** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software architect · native Thai, learning Catalan
 
-Here are some ideas to get you started:
+Yo, I'm a security researcher. Building CLI tools. 🐛 🌊
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Off-screen:** Into cats. Trying to keep the plants alive.
+
+**Daily drivers:** `TypeScript & React` · `Python & Django` · `Kotlin & Android` · `Haskell` · `PHP` · `OCaml` · `Kotlin`
+
+**Quick intro:** Software architect · Scala.
+
+Always happy to talk shop.
